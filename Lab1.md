@@ -21,3 +21,7 @@ https://github.com/SAISRIHARSHAS/ASE-LabAssignment/wiki
 4) Create GitHub Account. Create a repository in remote Github. Clone it to local machine. Create 2 (Source and Documentation) directories in local github. Put the screenshots of class diagram and analytics graph under documentation directory in the local windows Github and sync it to remote Github.
 
 Screen shot for class diagram: https://github.com/SAISRIHARSHAS/ASE-LabAssignment/blob/master/Lab%201/Documentation/Chat%20Application%20UML%20DIAGRAM.png
+
+Screen shot Graph1: https://github.com/SAISRIHARSHAS/ASE-LabAssignment/blob/master/Lab%201/Documentation/Graph%201.png
+Screen shot Graph2: https://github.com/SAISRIHARSHAS/ASE-LabAssignment/blob/master/Lab%201/Documentation/Graph%202.png
+Screen Shot Graph 3: https://github.com/SAISRIHARSHAS/ASE-LabAssignment/blob/master/Lab%201/Documentation/Graph%203.png
