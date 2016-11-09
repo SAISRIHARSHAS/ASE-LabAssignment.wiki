@@ -1,2 +1,6 @@
-Please find the Lab 9 Documnetation and Source here:
-https://github.com/SAISRIHARSHAS/ASE-LabAssignment/tree/master/Lab%209
+Please find the Lab 9 Report here:
+https://github.com/SAISRIHARSHAS/ASE-LabAssignment/blob/master/Lab%209/Documentation/Lab%209%20Report.pdf
+Documentation:
+https://github.com/SAISRIHARSHAS/ASE-LabAssignment/tree/master/Lab%209/Documentation
+Source:
+https://github.com/SAISRIHARSHAS/ASE-LabAssignment/tree/master/Lab%209/Source
